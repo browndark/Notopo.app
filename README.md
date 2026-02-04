@@ -308,7 +308,7 @@ no_topo/
 
 ## 📝 Licença
 
-Projeto educacional. Livre para uso e modificação.
+
 
 ---
 
